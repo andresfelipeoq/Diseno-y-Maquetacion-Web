@@ -2,6 +2,8 @@
 
 # Diseño y Maquetación Web
 
+https://andresfelipeoq.github.io/Diseno-y-Maquetacion-Web/
+
 **Sitio web interactivo sobre diseño de interfaces, experiencia de usuario, diseño responsivo, HTML, CSS y frameworks, con ejemplos que se pueden manipular.**
 
 Docente: Ingeniero de Software Andrés Felipe Osorio Quintero
@@ -78,15 +80,6 @@ diseno-maquetacion-web/
 └── README.md      Documentación
 ```
 
-## Editar el contenido
-
-El texto está en la constante `C` de `script.js`. Cada tema tiene esta forma, y el último valor, opcional, es el nombre de un ejemplo interactivo definido en `DEMOS`:
-
-```js
-L("Nombre del tema", "Qué es", "Cómo se aplica", "Por qué importa hacia el futuro", "nombreDelEjemplo")
-```
-
----
 
 <div align="center">
 
